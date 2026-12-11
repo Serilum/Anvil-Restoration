@@ -59,10 +59,10 @@ public class AnvilInteractEvent {
 			if (!player.isCreative()) {
 				itemStack.shrink(1);
 			}
-			world.playSound(null, pos.getX(), pos.getY(), pos.getZ(), SoundEvents.ANVIL_PLACE, SoundSource.BLOCKS, 0.5F, 1.0F);
+			world.playSound(null, pos.getX(), pos.getY(), pos.getZ(), SoundEvents.ANVIL.placeSound().orElseThrow(), SoundSource.BLOCKS, 0.5F, 1.0F);
 		}
 		else {
-			world.playSound(null, pos.getX(), pos.getY(), pos.getZ(), SoundEvents.ANVIL_BREAK, SoundSource.BLOCKS, 0.5F, 1.0F);
+			world.playSound(null, pos.getX(), pos.getY(), pos.getZ(), SoundEvents.ANVIL.breakSound().orElseThrow(), SoundSource.BLOCKS, 0.5F, 1.0F);
 		}
 		
 		return InteractionResult.SUCCESS;

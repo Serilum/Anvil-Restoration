@@ -2,8 +2,8 @@ package com.serilum.anvilrestoration;
 
 import com.serilum.anvilrestoration.neoforge.events.NeoForgeAnvilInteractEvent;
 import com.serilum.anvilrestoration.util.Reference;
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
