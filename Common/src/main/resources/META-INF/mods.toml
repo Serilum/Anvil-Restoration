@@ -6,7 +6,7 @@ logoFile="icon.png"
 
 [[mods]]
 modId="anvilrestoration"
-version="2.6"
+version="2.7"
 displayName="Anvil Restoration"
 displayURL="https://serilum.com/mod/anvil-restoration"
 authors="Serilum"
@@ -22,7 +22,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.anvilrestoration]]
     modId="collective"
     mandatory=true
-    versionRange="[9.2,)"
+    versionRange="[9.3,)"
     ordering="NONE"
     side="BOTH"
 
